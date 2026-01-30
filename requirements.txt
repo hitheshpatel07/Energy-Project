@@ -1,0 +1,12 @@
+pandas
+numpy
+streamlit
+plotly
+scikit-learn
+prophet
+faiss-cpu
+matplotlib
+joblib
+tqdm
+python-dateutil
+

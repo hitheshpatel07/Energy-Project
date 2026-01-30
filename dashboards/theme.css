@@ -1,0 +1,113 @@
+/* dashboards/theme.css */
+
+/* Reset-ish for Streamlit containers */
+body, .block-container {
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #1f2937;
+}
+
+/* Top bar */
+.topbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 28px;
+  background: linear-gradient(90deg,#0f172a,#0b1220);
+  color: #fff;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  margin-bottom: 18px;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.4);
+}
+.brand{
+  font-size:20px;
+  font-weight:700;
+  letter-spacing:0.4px;
+}
+.navlinks{
+  display:flex;
+  gap:12px;
+}
+.navlink{
+  color: rgba(255,255,255,0.88);
+  text-decoration:none;
+  padding:8px 12px;
+  border-radius:6px;
+  transition: all .15s ease;
+  font-weight:600;
+  font-size:14px;
+}
+.navlink:hover{
+  background: rgba(255,255,255,0.06);
+  transform: translateY(-1px);
+}
+
+/* Hero */
+.hero{
+  background: linear-gradient(180deg, rgba(15,23,42,0.04), rgba(255,255,255,0));
+  padding:22px 18px;
+  border-radius:10px;
+  margin-bottom:18px;
+}
+.hero-title{
+  margin:0;
+  font-size:28px;
+  color:#0b1220;
+  font-weight:700;
+}
+.hero-sub{
+  margin:6px 0 0 0;
+  color:#374151;
+  font-size:14px;
+}
+
+/* Cards */
+.card{
+  background: #ffffff;
+  border-radius:10px;
+  box-shadow: 0 6px 18px rgba(11, 11, 12, 0.716);
+  padding:12px;
+  margin:8px;
+  display:inline-block;
+  vertical-align: top;
+}
+.card-body h3{
+  margin:0 0 6px 0;
+  font-size:16px;
+}
+.card-text{
+  font-size:13px;
+  color:#4b5563;
+}
+
+/* Section headings */
+.section-title{
+  font-size:18px;
+  margin-top:8px;
+  margin-bottom:8px;
+  color:#0b1220;
+  font-weight:700;
+}
+
+/* Footer */
+.site-footer{
+  margin-top:28px;
+  padding:18px;
+  color:#6b7280;
+  font-size:13px;
+  border-top:1px solid rgba(15,23,42,0.04);
+  text-align:center;
+}
+
+/* Streamlit specific small tweaks */
+.stButton>button {
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: linear-gradient(90deg,#0f172a,#0b1220);
+  color: #fff;
+  border: none;
+}
+.stDownloadButton>button {
+  border-radius: 8px;
+  padding: 8px 12px;
+}
